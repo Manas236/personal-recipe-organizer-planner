@@ -1,0 +1,79 @@
+{
+  "version": 10,
+  "files": {
+    "app.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "models.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "db_manager.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "recipe_service.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "meal_planner_service.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "main.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "unit_converter.py": {
+      "name": "unit_converter.py",
+      "module": "core",
+      "status": "completed",
+      "dependencies": [],
+      "failures": 1
+    },
+    "tag_manager.py": {
+      "name": "tag_manager.py",
+      "module": "core",
+      "status": "skipped",
+      "dependencies": [
+        "db_manager.py",
+        "models.py"
+      ],
+      "failures": 1
+    },
+    "search_engine.py": {
+      "name": "search_engine.py",
+      "module": "core",
+      "status": "skipped",
+      "dependencies": [
+        "models.py",
+        "db_manager.py"
+      ],
+      "failures": 2
+    },
+    "reporting.py": {
+      "name": "reporting.py",
+      "module": "core",
+      "status": "completed",
+      "dependencies": [
+        "meal_planner_service.py",
+        "recipe_service.py"
+      ],
+      "failures": 1
+    }
+  },
+  "last_updated": "2026-06-01T15:05:44.800759"
+}
